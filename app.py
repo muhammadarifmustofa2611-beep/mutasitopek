@@ -393,7 +393,7 @@ def submit_form(session, payload):
 # =====================================================
 
 st.set_page_config(page_title="MONIT Importer v2", layout="wide")
-st.title("Excel → Google Form MONIT (Mutation)")
+st.title("INPUT MUTASI CSO")
 
 # Jam real-time (WIB) sebagai referensi saat isi Create Ticket date/time
 # manual -- jalan sendiri tiap detik di browser, tidak perlu buka tab lain.
